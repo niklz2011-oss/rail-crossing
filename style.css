@@ -14,3 +14,21 @@ header .brandSubtitle{margin:10px 0 0;font-weight:650;color:#fff;max-width:32ch}
 header .brandSlogan{margin:5px 0 0;color:#bde2d8;font-size:.89rem;max-width:33ch}
 header h1{font-size:clamp(36px,8.5vw,68px)}
 @media(max-width:550px){header h1{font-size:clamp(28px,9vw,46px)}}
+
+/* barrier wordmark */
+header h1{
+ position:relative;isolation:isolate;width:max-content;max-width:100%;padding:0 .12em .06em;margin:.26em 0 .22em;
+ font-size:clamp(33px,8.05vw,65px);line-height:1.03;letter-spacing:-.047em;overflow-wrap:anywhere;
+ color:#fff;paint-order:stroke fill;-webkit-text-stroke:.045em #111d22;text-shadow:0 .055em .10em #101419d6;
+}
+header h1::before{
+ content:"";position:absolute;z-index:-1;left:-.045em;right:-.08em;top:51%;height:.38em;
+ transform:skewY(-1.8deg);border:1px solid #fff8;border-radius:.077em;
+ background:repeating-linear-gradient(125deg,#f9f3e8 0 .43em,#c83735 .43em .86em);
+ box-shadow:0 .07em .16em #111b22a0;
+}
+header h1::after{
+ content:"";position:absolute;z-index:-1;top:52%;left:-.03em;width:.16em;height:.35em;
+ border-radius:.04em;background:#263942;border:1px solid #ebefeeb0;
+}
+@media(max-width:550px){header h1{font-size:clamp(26px,8.15vw,43px);margin-top:.37em}}
