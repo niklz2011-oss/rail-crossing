@@ -9,3 +9,8 @@ header{background:#142d38;min-height:250px;display:flex;flex-direction:column;ju
 header::after{inset:0;width:auto;height:auto;border:0;transform:none;background:linear-gradient(90deg,#101d25e6 0%,#101d2588 47%,transparent 76%),url('./crossing.jpg') right center/cover no-repeat}
 header::before{content:"Иллюстрация · не трансляция";position:absolute;z-index:0;right:12px;bottom:9px;padding:3px 7px;border-radius:6px;background:#0b1d22e0;color:#e6f3f0;font-size:.66rem;letter-spacing:.02em}
 @media(max-width:550px){header{display:block;min-height:0;padding:20px 17px 144px}header::after{top:auto;height:126px;background:linear-gradient(0deg,#101d2544,transparent 38%),url('./crossing.jpg') right center/cover no-repeat}header::before{bottom:6px;right:7px}header h1{font-size:clamp(29px,9vw,46px)}}
+
+header .brandSubtitle{margin:10px 0 0;font-weight:650;color:#fff;max-width:32ch}
+header .brandSlogan{margin:5px 0 0;color:#bde2d8;font-size:.89rem;max-width:33ch}
+header h1{font-size:clamp(36px,8.5vw,68px)}
+@media(max-width:550px){header h1{font-size:clamp(28px,9vw,46px)}}
