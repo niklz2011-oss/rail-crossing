@@ -14,3 +14,18 @@ header .brandSubtitle{margin:10px 0 0;font-weight:650;color:#fff;max-width:32ch}
 header .brandSlogan{margin:5px 0 0;color:#bde2d8;font-size:.89rem;max-width:33ch}
 header h1{font-size:clamp(36px,8.5vw,68px)}
 @media(max-width:550px){header h1{font-size:clamp(28px,9vw,46px)}}
+/* Horizontal barrier wordmark: the bands are clipped inside the letters. */
+header h1{
+  position:relative;width:max-content;max-width:100%;margin:.22em 0 .07em;padding:.025em .065em .085em .025em;
+  text-transform:uppercase;font-size:clamp(36px,7.5vw,63px);font-weight:950;line-height:1.04;
+  letter-spacing:-.057em;overflow-wrap:anywhere;color:#fff;filter:drop-shadow(0 3px 4px #061118);
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  header h1{
+    background-image:linear-gradient(to bottom,#d83b3b 0 31%,#fff7ea 31% 48%,#d83b3b 48% 65%,#fff7ea 65% 82%,#d83b3b 82% 100%);
+    background-clip:text;-webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    -webkit-text-stroke:.014em rgba(17,25,29,.65);
+  }
+}
+@media(max-width:550px){header h1{font-size:clamp(25px,8.1vw,41px);margin-top:.24em}}
